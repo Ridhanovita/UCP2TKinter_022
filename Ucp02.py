@@ -3,11 +3,11 @@ import sqlite3
 import random
 
 
-def __init__(self, nama, asalkampus, prodi, semester):
-    self.nama = nama
-    self.asalkampus = asalkampus
-    self.prodi = prodi
-    self.semester = semester
+def __init__(nama, asalkampus, prodi, semester):
+    nama = nama
+    asalkampus = asalkampus
+    prodi = prodi
+    semester = semester
 
 
 def Data_db():
